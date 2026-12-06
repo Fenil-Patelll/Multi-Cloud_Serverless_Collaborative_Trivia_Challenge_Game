@@ -21,5 +21,15 @@
   "repository": {
     "type": "git",
     "url": "https://git.cs.dal.ca/sumitk/csci5410-summer-23-sdp33.git"
+  },
+  "overrides": {
+    "body-parser": "^1.20.9",
+    "cookie": "^0.7.2",
+    "express": "^4.22.3",
+    "path-to-regexp": "^0.2.5",
+    "qs": "^6.17.1",
+    "send": "^0.19.2",
+    "serve-static": "^1.16.3",
+    "uuid": "^11.1.1"
   }
 }

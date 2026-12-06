@@ -8,10 +8,12 @@ import { useFormik } from "formik";
 import { EditProfileValidationSchema } from "../../utils/validationSchema";
 import AWS from "aws-sdk";
 
-// TODO: Remove constants credentials
+// NOTE: credentials come from env vars; anything bundled into a frontend is visible to users.
+// Prefer Cognito Identity Pool credentials or presigned S3 URLs from the backend.
 AWS.config.update({
-  accessKeyId: "***REMOVED***",
-  secretAccessKey: "***REMOVED***",
+  accessKeyId: process.env.REACT_APP_AWS_ACCESS_KEY_ID,
+  secretAccessKey: process.env.REACT_APP_AWS_SECRET_ACCESS_KEY,
+  sessionToken: process.env.REACT_APP_AWS_SESSION_TOKEN,
   region: "us-east-1",
 });
 

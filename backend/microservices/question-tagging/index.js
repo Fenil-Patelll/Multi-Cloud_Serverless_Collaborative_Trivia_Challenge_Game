@@ -5,7 +5,7 @@ module.exports.main = async (req, res) => {
     try {
         const question  = req.body;
         const response = await axios.post(
-            'https://language.googleapis.com/v1beta2/documents:classifyText?key=***REMOVED***', //replace with your NLP API Key
+            `https://language.googleapis.com/v1beta2/documents:classifyText?key=${process.env.GOOGLE_NLP_API_KEY}`,
             {
                 document: {
                     content: question + question + question,
