@@ -120,8 +120,8 @@ functions:
           arn: arn:aws:sqs:us-east-1:377747625142:team-notification-queue
     environment:
       TeamNotificationQueueUrl: 'https://sqs.us-east-1.amazonaws.com/377747625142/team-notification-queue'
-      EMAIL: sumit101.kumar.01@gmail.com
-      PASSWORD: ***REMOVED***
+      EMAIL: ${env:EMAIL_USER}
+      PASSWORD: ${env:EMAIL_PASSWORD}
 
 resources:
   Resources:
