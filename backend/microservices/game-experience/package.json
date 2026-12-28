@@ -21,11 +21,11 @@
     "firebase-admin": "^13.6.0",
     "serverless-http": "^3.2.0",
     "serverless-webpack": "^5.11.0",
-    "uuid": "^11.1.1"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@serverless/event-mocks": "^1.1.1",
-    "serverless": "^3.40.0",
+    "serverless": "^4.50.0",
     "serverless-dotenv-plugin": "^6.0.0",
     "serverless-dynamodb-local": "^0.2.40",
     "serverless-offline": "^14.8.5",
