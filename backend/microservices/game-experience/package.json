@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@serverless/event-mocks": "^1.1.1",
-    "serverless": "^3.40.0",
+    "serverless": "^4.50.0",
     "serverless-dotenv-plugin": "^6.0.0",
     "serverless-dynamodb-local": "^0.2.40",
     "serverless-offline": "^14.8.5",
